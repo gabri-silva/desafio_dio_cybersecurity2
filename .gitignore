@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.local/
+logs/
+sandbox_files/
